@@ -1,0 +1,14 @@
+# 忽略所有.log后缀的日志文件
+*.log
+
+# 忽略名为temp的文件夹及其内容
+temp/
+
+# 忽略Python虚拟环境文件夹
+.venv/
+
+# 忽略PyCharm的配置文件
+.idea/
+
+# 忽略单个文件（例如测试文件）
+test.txt
